@@ -1,0 +1,11 @@
+{
+  "name": "skulldoku",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Skulldoku - an offline skull logic puzzle (Meowdoku-style) for web and Android.",
+  "scripts": {
+    "dev": "python3 -m http.server 3000 --bind 127.0.0.1",
+    "test": "bun test.js"
+  }
+}

@@ -1,0 +1,19 @@
+# Internal files
+.cloud-attachments/
+.freebuff/
+
+# Dependencies and build output
+node_modules/
+android/build/
+android/app/src/main/assets/
+*.idsig
+
+# Keep the signing key private
+android/debug.keystore
+
+# The APK is attached to GitHub Releases
+Skulldoku.apk
+
+# OS files
+.DS_Store
+Thumbs.db
