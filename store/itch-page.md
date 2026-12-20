@@ -16,7 +16,7 @@ Downloadable (not HTML)
 
 ## Price
 
-No payments (free)
+$0 or donate (free download; optional donation, suggested $2.00)
 
 ## Platforms
 

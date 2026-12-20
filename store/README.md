@@ -30,7 +30,7 @@ What the live page uses:
 
 - Title, tagline and description from `itch-page.md`.
 - Genre **Puzzle**; tags: logic, skull, dark, offline, brain-training, casual, spooky (itch does not need "puzzle" or "android" as tags).
-- Kind **Downloadable**, status **Released**, price **No payments**, with the **Android** platform ticked on the `Skulldoku.apk` upload.
+- Kind **Downloadable**, status **Released**, price **$0 or donate** (free download with an optional donation; suggested amount $2.00), with the **Android** platform ticked on the `Skulldoku.apk` upload.
 - Cover: `store/cover-itch.png` (1260×1000). Screenshots: the five files in `store/screenshots/`.
 - Page theme: colors BG `#0d0a17`, BG 2 `#161022`, text `#ece6f5`, link `#f1c40f`, with `store/background.png` (Repeat Both, Align Center).
 - Metadata: input Touchscreen and Mouse; average session "A few minutes".
