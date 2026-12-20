@@ -38,5 +38,5 @@ SHA-256: 40ca11cb8a9b3fc3c0c9d1e26122ef405b139347513774c91fcfedf3d61193da
 The APK is signed with a debug key for direct download. Made by Grymmest Gaming.
 
 AI DISCLOSURE
-Skulldoku was made with AI help. The code and game text were written with an AI coding assistant (Freebuff). Some skull and Fire Demon art was first generated with AI image tools, then edited. Block textures, icons and layout were made with original code and hand edits. The sounds and the Grymmest Gaming logo are Grymmest Gaming's own. Full details are in the README.
+Skulldoku was made with AI help. The code and game text were written with an AI coding assistant (Freebuff). Some skull and Fire Demon art was first generated with AI image tools, then edited. Block textures, icons and layout were made with original code and hand edits. The sounds were made with AI tools, then edited. The Grymmest Gaming logo is Grymmest Gaming's own. Full details are in the README.
 ```

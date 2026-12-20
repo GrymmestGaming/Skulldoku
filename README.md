@@ -110,7 +110,7 @@ Skulldoku was made with AI help:
 
 - **Code and game text:** written with an AI coding assistant (Freebuff) from Grymmest Gaming's design and direction.
 - **Artwork:** some skull and Fire Demon art was first generated with AI image tools, then cut out and edited. Block textures, tombstones, icons and the layout were made with original code and hand edits. The Grymmest Gaming logo is Grymmest Gaming's own.
-- **Sound:** the two sounds are Grymmest Gaming's own recordings, edited in this project.
+- **Sound:** the two sound files were made with AI tools, then edited in this project. The other sound effects are generated in code written with an AI coding assistant.
 
 The fonts Creepster and Nunito are used under the SIL Open Font License 1.1; see [FONT-LICENSE](FONT-LICENSE).
 

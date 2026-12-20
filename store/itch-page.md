@@ -1,6 +1,6 @@
 # itch.io page copy
 
-Paste each block into the matching field on the itch.io **Create new project** page.
+The page is live at https://grymmest-gaming.itch.io/skulldoku (published 20 December 2026). These blocks match the live fields; paste each block into the matching field when editing.
 
 ## Title
 
@@ -28,7 +28,7 @@ Puzzle
 
 ## Tags
 
-puzzle, logic, skull, dark, offline, brain-training, casual, android, spooky
+logic, skull, dark, offline, brain-training, casual, spooky (Genre already covers puzzle and the Android platform covers android)
 
 ## Description
 
@@ -77,7 +77,7 @@ DIFFICULTY AND SCORE
 MADE WITH AI
 • Code and game text: written with an AI coding assistant (Freebuff) from Grymmest Gaming's design and direction.
 • Art: some skull and Fire Demon art was first generated with AI image tools, then edited. Block textures, icons and layout were made with original code and hand edits.
-• Sound: Grymmest Gaming's own recordings.
+• Sound: the two sound files were made with AI tools, then edited. The other sound effects are generated in code written with an AI coding assistant.
 
 INSTALL (Android 7.0 or newer)
 1. Download Skulldoku.apk below.
@@ -89,17 +89,32 @@ Skulldoku is free. Made by Grymmest Gaming.
 
 ## Generative AI disclosure
 
-This is the **Generative AI disclosure** field on the itch.io project edit page.
+This is the **Generative AI disclosure** section on the itch.io project edit page.
 
 - Contains results of generative AI: **Yes**
-- Tick: **Graphics**, **Text & Dialog**, **Code**
-- Leave unticked: **Sound** (both sounds are Grymmest Gaming's own recordings)
+- Tick: **Graphics**, **Text & Dialog**, **Code**, **Sound**
 - itch.io adds its AI tags to the page automatically.
+
+## Statement of AI usage
+
+```
+Code, build scripts, game text and page copy were written with an AI coding assistant (Freebuff) from Grymmest Gaming's design and direction. Some skull and Fire Demon art was first generated with AI image tools, then edited. Block textures, icons and layout were made with original code and hand edits. The two sound files were made with AI tools, then edited; the other sound effects are generated in code written with an AI coding assistant. The Grymmest Gaming logo is Grymmest Gaming's own. Screenshots are captures of the real app.
+```
+
+## Download & install instructions
+
+```
+1. Download Skulldoku.apk.
+2. Open it on your phone and allow installs from this source when Android asks.
+3. If Android says "unsafe app blocked", tap More details, then Install anyway.
+
+Skulldoku needs Android 7.0 or newer.
+```
 
 ## Uploads
 
 - File: `Skulldoku.apk` (project root) — tick **Android**
-- Cover image: `store/cover.png` (1260×720)
+- Cover image: `store/cover-itch.png` (1260×1000; itch shows covers at 630×500)
 - Screenshots: `store/screenshots/01-gameplay.png`, `02-solved.png`, `03-9x9.png`, `04-explain.png`, `05-newgame.png` (780×1688)
 - Page background: `store/background.png` (1920×1080)
 - Release notes: `First release (v1.0.0).`
@@ -108,6 +123,9 @@ This is the **Generative AI disclosure** field on the itch.io project edit page.
 
 - Status: **Released**
 - Players: **1**
-- Input: **Touch** and **Mouse** (point and click)
+- Input: **Touchscreen** and **Mouse**
+- Average session: **A few minutes**
 - Content warnings: none
 - In-app purchases / ads: none
+- Theme: BG `#0d0a17`, BG 2 `#161022`, text `#ece6f5`, link `#f1c40f`; background `store/background.png`, Repeat Both, Align Center, Fixed off
+- Community: Comments
